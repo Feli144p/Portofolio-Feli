@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aesthetic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Feli.</a>
+            <div class="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+            </div>
+            <a href="#contact" class="nav-btn">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge">
+                        <span class="dot"></span>
+                        Student Portfolio
+                    </div>
+                    <h1 class="hero-title">Hi, I am <span class="gradient-text">Feli Laila</span></h1>
+                    <p class="hero-desc">A vocational high school student focused on weaving code and digital design into seamless, minimal web experiences.</p>
+                    <div class="btn-group">
+                        <a href="#projects" class="btn-primary">View Projects</a>
+                        <a href="#about" class="btn-secondary">More About Me</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="avatar-box">
+                        <img src="WhatsApp Image 2026-06-09 at 00.05.26.jpeg" alt="Foto Feli Laila" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py section-alt">
+        <div class="container">
+            <div class="sec-header">
+                <h2>About Me</h2>
+                <p>Who I Am</p>
+            </div>
+            <p class="about-text">
+                Saya adalah siswa SMK jurusan teknologi dengan minat mendalam pada pengembangan aplikasi web dan UI/UX design. Senang menuangkan ide dari konsep kasar di Figma menjadi sistem backend terstruktur menggunakan kombinasi PHP dan MySQL. Berkomitmen menciptakan antarmuka yang bersih, fungsional, dan ramah di mata.
+            </p>
+            <div class="tag-container">
+                <span class="tag">PHP & MySQL</span>
+                <span class="tag">Figma Prototyping</span>
+                <span class="tag">HTML & CSS</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py">
+        <div class="container">
+            <div class="sec-header">
+                <h2>Selected Works</h2>
+                <p>Projects Showcase</p>
+            </div>
+            <div class="project-grid">
+                <div class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-badge">Web App</span>
+                            <span class="card-num">01/03</span>
+                        </div>
+                        <h3>Smartphone Marketplace</h3>
+                        <p>Aplikasi e-commerce berbasis web yang memuat modul login autentik, database keranjang, serta display katalog.</p>
+                    </div>
+                    <div class="card-footer">#PHP_Native #MySQL</div>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-badge badge-purple">UI/UX Design</span>
+                            <span class="card-num">02/03</span>
+                        </div>
+                        <h3>Interactive Mobile Prototype</h3>
+                        <p>Eksplorasi antarmuka digital dengan fokus pada komponen mikro dan corner-radius yang halus di Figma.</p>
+                    </div>
+                    <div class="card-footer">#Figma #Wireframing</div>
+                </div>
+                <div class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-badge badge-green">Research Task</span>
+                            <span class="card-num">03/03</span>
+                        </div>
+                        <h3>UI Component Breakdown</h3>
+                        <p>Analisis arsitektur antarmuka aplikasi populer untuk memisahkan logika State, Props, dan komponen modular.</p>
+                    </div>
+                    <div class="card-footer">#Deconstruction #Analysis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py section-alt">
+        <div class="container">
+            <div class="sec-header">
+                <h2>Let's Connect</h2>
+                <p>Find Me On</p>
+            </div>
+            
+            <div class="contact-grid">
+                <a href="https://instagram.com/flcy_lvv" target="_blank" class="contact-card">
+                    <div class="contact-icon">📸</div>
+                    <h3>Instagram</h3>
+                    <p>@flcy_lvv</p>
+                </a>
+
+                <a href="https://tiktok.com/@nellrayy.py" target="_blank" class="contact-card">
+                    <div class="contact-icon">🎵</div>
+                    <h3>TikTok</h3>
+                    <p>@nellrayy.py</p>
+                </a>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=felilailar@gmail.com" target="_blank" class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>felilailar@gmail.com</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py">
+        <div class="container">
+            <div class="sec-header">
+                <h2>Experience</h2>
+                <p>Input Form</p>
+            </div>
+            
+            <div class="form-container">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="project-name" name="project_name" placeholder="Project / Experience" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="year" name="year" placeholder="Year" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="description" name="description" rows="5" placeholder="Project Description" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Add Experience</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026. Designed with soft tones.</p>
+    </footer>
+
+</body>
+</html>
